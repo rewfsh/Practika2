@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сохраним память вместе</title>
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+   <header class="main-header">
+    <nav class="navbar">
+
+        <div class="burger-menu" id="burgerToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-group">
+            <a href="#" class="nav-link">Главная</a>
+            <a href="#" class="nav-link">Герои</a>
+        </div>
+
+        <div class="logo-container">
+            <div class="logo-circle">
+                <img src="./img/logo.png" alt="Логотип" class="logo-img">
+            </div>
+        </div>
+
+        <div class="nav-group">
+            <a href="#" class="nav-link">История</a>
+            <a href="#" class="nav-link">Битвы</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<div class="side-panel" id="sidePanel">
+    <button class="close-btn" id="closePanel">✕</button>
+
+    <a href="#">Главная</a>
+    <a href="#">Герои</a>
+    <a href="#">История</a>
+    <a href="#">Битвы</a>
+</div>
+        
+        
+    <main class="main-content">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>Сохраним память вместе</h2>
+                <p>Их голоса, их письма, их подвиг. Сохраним память о поколении, которое спасло мир.</p>
+                <a href="#" class="btn-primary">Узнать больше</a>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="info-card">
+            <div class="card-image">
+                <img src="./img/soldats-foto.png" alt="Герои">
+            </div>
+            <div class="card-text">
+                <h2 class="title-large">Герои Великой Отечественной войны. Настоящие истории советских солдат</h2>
+                <p class="desc-large">Во время Великой Отечественной войны за подвиги на фронте и за его пределами государственные награды получили около 11,5 млн бойцов и тружеников тыла. Звания Героев Советского Союза с сопутствующей медалью «Золотая Звезда» присвоили более 11 тыс. человек.</p>
+                <a href="#" class="btn-secondary">Смотреть всех героев</a>
+            </div>
+        </section>
+
+              
+       
+    <div class="content-panel">
+    <div class="slider-header-container">
+        <h2 class="panel-title">Герои Великой Отечественной войны. Настоящие истории советских солдат</h2>
+        <p class="panel-subtitle">Во время Великой Отечественной войны за подвиги на фронте и за его пределами государственные награды получили около 11,5 млн бойцов</p>
+    </div>
+
+    <section class="heroes-slider-section">
+        
+        <div class="slider-action-bar">
+            <div class="red-info-badge">
+                За каждой битвой на карте — судьбы людей. Их подвиг заслуживает того, чтобы знать их в лицо и по имени.
+            </div>
+            
+            <div class="action-group">
+                <a href="#" class="btn-view-all">Посмотреть всех</a>
+                <a href="#" class="btn-arrow-circle">↗</a>
+            </div>
+        </div>
+
+        
+        <div class="slider-container">
+            <button class="nav-arrow prev">←</button>
+            
+            <div class="cards-wrapper">
+                <div class="hero-card">
+                    <div class="hero-img-box">
+                        <img src="./img/gerois/f1.png" alt="Вера Хоружая">
+                    </div>
+                    <div class="hero-info">
+                        <h3>Вера Захаровна Хоружая</h3>
+                        <p>Один из организаторов и руководителей комсомольско-молодёжного подполья...</p>
+                        <div class="card-action-group">
+                            <a href="#" class="btn-card-more">Узнать больше</a>
+                            <a href="#" class="btn-card-arrow">↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-img-box">
+                        <img src="./img/gerois/f2.png" alt="Вера Хоружая">
+                    </div>
+                    <div class="hero-info">
+                        <h3>Иван Андреевич Счастный</h3>
+                        <p>Один из организаторов и руководителей комсомольско-молодёжного подполья...</p>
+                        <div class="card-action-group">
+                            <a href="#" class="btn-card-more">Узнать больше</a>
+                            <a href="#" class="btn-card-arrow">↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-img-box">
+                        <img src="./img/gerois/f3.png" alt="Вера Хоружая">
+                    </div>
+                    <div class="hero-info">
+                        <h3>Курбатов Михаил Тихонович</h3>
+                        <p>Родился в железнодорожном посёлке, история которого связана со строительством магистрали...</p>
+                        <div class="card-action-group">
+                            <a href="#" class="btn-card-more">Узнать больше</a>
+                            <a href="#" class="btn-card-arrow">↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="nav-arrow next">→</button>
+        </div>
+
+        
+    </section>
+
+    
+    <section class="belarus-history-section">
+        <div class="history-text">
+            <h2>Их имена навечно вписаны в историю Беларуси</h2>
+            <p>В этом разделе мы храним имена и лица тех, чьим мужеством и жертвой была добыта Победа. Герои Советского Союза, партизаны, подпольщики, простые солдаты и труженики тыла — все, для кого защита родной земли стала делом чести. Здесь — не просто сухие строчки биографий, а истории личного подвига, навсегда вписанные в летопись Беларуси. Мы помним каждого.</p>
+        </div>
+        <div class="history-image">
+            <img src="./img/veterans.png" alt="Ветераны">
+        </div>
+    </section>
+        </div>
+
+
+        <div class="content-panel">
+    <section class="battles-slider-section">
+        <div class="battles-header">
+            <h2 class="panel-title">Поворотные сражения</h2>
+            <p class="panel-subtitle">Каждое из этих сражений стало ключевой точкой на карте войны, изменившей ход истории.</p>
+            
+            <div class="battles-nav">
+                <button class="nav-arrow-small prev" id="battlePrev">‹</button>
+                <button class="nav-arrow-small next active" id="battleNext">›</button>
+            </div>
+        </div>
+
+        <div class="battles-container">
+            <div class="battles-wrapper" id="battlesWrapper">
+    <div class="battle-card side" data-index="0">
+        <img src="./img/bitv/Grodno.png" alt="Берлин">
+        <div class="battle-info-main">
+            <h3>Сталинградская битва</h3>
+            <p>200 дней ада, после которых немецкая армия впервые была окружена и уничтожена. Психологический перелом.</p>
+
+            <span class="battle-date">(17 июля 1942 года - 2 февраля 1943 года)</span>
+        </div>
+    </div>
+
+    <div class="battle-card active" data-index="1">
+        <img src="./img/bitv/Grodno.png" alt="Гродно">
+        <div class="battle-info-main">
+            <h3>Оборона Гродно</h3>
+            <p>В первые недели Второй мировой войны, когда немецкие войска стремительно продвигались вглубь Польши, небольшой гарнизон и жители Гродно встали на пути врага. Город вел неравные уличные бои, которые вошли в историю как один из ярких примеров народного сопротивления.</p>
+            <span class="battle-date">(20-22 сентября 1939 года)</span>
+        </div>
+    </div>
+
+    <div class="battle-card side" data-index="2">
+        <img src="./img/bitv/Curck.png" alt="Курская дуга">
+        <div class="battle-info-main">
+            <h3>Курская битва</h3>
+            <p>Крупнейшее танковое сражение в истории, окончательный переход инициативы к Красной Армии.
+Дежвиз блока: «После Курска немецкий солдат уже не смотрел на восток с надеждой.»</p>
+
+            <span class="battle-date"> (12 июля - 23 августа 1943)</span>
+        </div>
+    </div>
+</div>
+        </div>
+
+        <div class="battle-footer-card">
+            <div class="footer-card-text">
+                <h3>От Москвы до Берлина</h3>
+                <p>Перед вами — ключевые сражения, определившие ход войны.Каждая битва здесь — история подвига, стратегии и стойкости.Выберите сражение, чтобы детально изучить его хронику, увидеть карты операций, узнать о героях и понять историческое значение этого рубежа.</p>
+            </div>
+            <div class="footer-card-img">
+                <img src="./img/bitv/reichstag.png" alt="Знамя">
+            </div>
+        </div>
+    </section>
+        </div>
+       
+       
+        <div class="map-section">
+  <h2 class="title">Места боевой славы</h2>
+  
+  <div class="block-wrapper">
+   
+    <div class="content-border">
+        <div class="map-container">
+            <img src="./img/maps.png" alt="Карта" class="map-image">
+            
+            
+            <div class="pin" style="top: 25%; left: 16%;"><img src="./img/pin.svg" alt=""></div>
+            <div class="pin" style="top: 20%; left: 35%;"><img src="./img/pin.svg" alt=""></div>
+            <div class="pin" style="top: 40%; left: 33%;"><img src="./img/pin.svg" alt=""></div>
+            <div class="pin" style="top: 15%; left: 63%;"><img src="./img/pin.svg" alt=""></div>
+            <div class="pin" style="top: 35%; left: 80%;"><img src="./img/pin.svg" alt=""></div>
+        </div>
+
+        <div class="info-panel">
+            <h2>Московская битва (30 сентября 1941 — 20 апреля 1942)</h2>
+            <p>
+                Крупнейшее сражение первого года войны, где впервые был развеян миф о непобедимости вермахта. 
+                Ценой невероятных усилий защитников столицы немецкое наступление было остановлено, а затем 
+                отброшено на 100-250 км, что стало первым стратегическим поражением Германии.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="search-bar">
+        <img src="./img/pin.svg" class="icon-geo" alt="">
+        <input type="text" placeholder="Ищите локацию которая вас интересует">
+        <button class="btn-search">
+            Поиск <img src="./img/search-icon.svg" class="icon-zoom" alt="">
+        </button>
+    </div>
+</div>
+</div>
+<div class="memorial-container">
+    
+    <header class="top-banner">
+        <div class="banner-card">
+            <div class="flower-icon">
+                <img src="./img/Vector.png" alt="icon">
+            </div>
+            <h1>Дорога Памяти:<br>1941-1945</h1>
+            <p>Отступая, сражаясь и побеждая. По дням и месяцам — хроника Великой Отечественной войны, от трагического начала 22 июня до победного салюта 9 мая.</p>
+            <a href="#" class="btn-transparent">Изучить хронику</a>
+        </div>
+    </header>
+<div class="year-section-wrapper">
+   
+    <section class="year-section">
+        <div class="year-card">
+            
+            <!-- Лево: Текст -->
+            <div class="col-left">
+                <div class="text-wrap">
+                    <h2>Год внезапного<br>удара и народного<br>сопротивления</h2>
+                    <p>22 июня — начало войны. Тяжёлые отступления, огромные потери, оборона Брестской крепости, блокада Ленинграда. Первая победа — контрнаступление под Москвой в декабре. Блицкриг провалился.</p>
+                    <a href="#" class="btn-transparent">Читать подробнее</a>
+                </div>
+            </div>
+
+            <!-- Центр: Полупрозрачная красная полоса -->
+            <div class="col-center">
+                <div class="glass-red-bar">
+                    <span class="year-label">19<br>41</span>
+                </div>
+            </div>
+
+            <!-- Право: Изображение -->
+            <div class="col-right">
+                <div class="photo-frame">
+                    <img src="./img/year/1941.png" alt="1941 год">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="year-section">
+        <div class="year-card">
+            
+            <!-- Лево: Текст -->
+            <div class="col-left">
+                <div class="text-wrap">
+                    <h2>Год внезапного<br>удара и народного<br>сопротивления</h2>
+                    <p>22 июня — начало войны. Тяжёлые отступления, огромные потери, оборона Брестской крепости, блокада Ленинграда. Первая победа — контрнаступление под Москвой в декабре. Блицкриг провалился.</p>
+                    <a href="#" class="btn-transparent">Читать подробнее</a>
+                </div>
+            </div>
+
+            <!-- Центр: Полупрозрачная красная полоса -->
+            <div class="col-center">
+                <div class="glass-red-bar">
+                    <span class="year-label">19<br>41</span>
+                </div>
+            </div>
+
+            <!-- Право: Изображение -->
+            <div class="col-right">
+                <div class="photo-frame">
+                    <img src="./img/year/1941.png" alt="1941 год">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="year-section">
+        <div class="year-card">
+            
+            <!-- Лево: Текст -->
+            <div class="col-left">
+                <div class="text-wrap">
+                    <h2>Год внезапного<br>удара и народного<br>сопротивления</h2>
+                    <p>22 июня — начало войны. Тяжёлые отступления, огромные потери, оборона Брестской крепости, блокада Ленинграда. Первая победа — контрнаступление под Москвой в декабре. Блицкриг провалился.</p>
+                    <a href="#" class="btn-transparent">Читать подробнее</a>
+                </div>
+            </div>
+
+            <!-- Центр: Полупрозрачная красная полоса -->
+            <div class="col-center">
+                <div class="glass-red-bar">
+                    <span class="year-label">19<br>41</span>
+                </div>
+            </div>
+
+            <!-- Право: Изображение -->
+            <div class="col-right">
+                <div class="photo-frame">
+                    <img src="./img/year/1941.png" alt="1941 год">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="year-section">
+        <div class="year-card">
+            
+            <!-- Лево: Текст -->
+            <div class="col-left">
+                <div class="text-wrap">
+                    <h2>Год внезапного<br>удара и народного<br>сопротивления</h2>
+                    <p>22 июня — начало войны. Тяжёлые отступления, огромные потери, оборона Брестской крепости, блокада Ленинграда. Первая победа — контрнаступление под Москвой в декабре. Блицкриг провалился.</p>
+                    <a href="#" class="btn-transparent">Читать подробнее</a>
+                </div>
+            </div>
+
+            <!-- Центр: Полупрозрачная красная полоса -->
+            <div class="col-center">
+                <div class="glass-red-bar">
+                    <span class="year-label">19<br>41</span>
+                </div>
+            </div>
+
+            <!-- Право: Изображение -->
+            <div class="col-right">
+                <div class="photo-frame">
+                    <img src="./img/year/1941.png" alt="1941 год">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="year-section">
+        <div class="year-card">
+            
+            <!-- Лево: Текст -->
+            <div class="col-left">
+                <div class="text-wrap">
+                    <h2>Год внезапного<br>удара и народного<br>сопротивления</h2>
+                    <p>22 июня — начало войны. Тяжёлые отступления, огромные потери, оборона Брестской крепости, блокада Ленинграда. Первая победа — контрнаступление под Москвой в декабре. Блицкриг провалился.</p>
+                    <a href="#" class="btn-transparent">Читать подробнее</a>
+                </div>
+            </div>
+
+            <!-- Центр: Полупрозрачная красная полоса -->
+            <div class="col-center">
+                <div class="glass-red-bar">
+                    <span class="year-label">19<br>41</span>
+                </div>
+            </div>
+
+            <!-- Право: Изображение -->
+            <div class="col-right">
+                <div class="photo-frame">
+                    <img src="./img/year/1941.png" alt="1941 год">
+                </div>
+            </div>
+
+        </div>
+    </section></div>
+</div>
+<section class="info-divider">
+    <div class="divider-content">
+        <h2 class="divider-title">1418 ДНЕЙ: ПУТЬ ПОТЕРЬ И СТОЙКОСТИ</h2>
+        <p class="divider-text">
+            Эта дорога — путь через потерю и стойкость, через 1418 дней, которые изменили миллионы судеб. 
+            Она ведёт нас не только к Победе, но и к пониманию цены, которая за неё заплачена. 
+            Помнить каждый год — значит помнить каждого человека.
+        </p>
+    </div>
+    
+</section>
+<footer class="footer">
+  <!-- Верхняя часть: фото на всю ширину без боковых отступов -->
+  <div class="footer-hero">
+    <div class="footer-hero-inner">
+      <img src="./img/Vector.png" class="footer-flower" alt="">
+      <h2 class="footer-title">За каждым именем на этом сайте — судьба человека,<br>который отдал жизнь за мирное небо над нашей головой.</h2>
+      <p class="footer-text">Если у Вас есть материалы или истории о ветеранах вашей семьи — свяжитесь с нами.<br>Давайте сохраним память вместе!</p>
+    </div>
+  </div>
+
+  <!-- Форма: нависает над стыком блоков -->
+  <div class="footer-form-container">
+    <form class="footer-form">
+      <div class="input-group">
+        <img src="./img/eva_email-fill.png" alt="">
+        <input type="text" placeholder="Обратиться в поддержку">
+      </div>
+      <button type="submit">Отправить</button>
+    </form>
+  </div>
+
+  <!-- Нижняя часть: белая панель с отступами 8% -->
+  <div class="footer-nav">
+    <div class="footer-nav-content">
+      <div class="footer-logo">
+        <img src="./img/logo.png" alt="Logo">
+      </div>
+      <div class="footer-menu-block">
+        <div class="footer-menu-top">
+          <h3>Навигация По Сайту</h3>
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-menu-bottom">
+          <nav>
+            <a href="#" class="active">Главная</a>
+            <a href="#">Герои</a>
+            <a href="#">История</a>
+            <a href="#">Битвы</a>
+            <a href="#">Карта</a>
+          </nav>
+          <span class="footer-motto">История не заканчивается на этих страницах</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Красная полоса -->
+  <div class="footer-legal">
+    <a href="#">Политика обработки персональных данных</a>
+  </div>
+</footer>
+    </main>
+    <script>
+
+
+const burger = document.getElementById("burgerToggle");
+const sidePanel = document.getElementById("sidePanel");
+const closePanel = document.getElementById("closePanel");
+
+if (burger && sidePanel && closePanel) {
+    burger.addEventListener("click", () => {
+        sidePanel.classList.add("active");
+    });
+
+    closePanel.addEventListener("click", () => {
+        sidePanel.classList.remove("active");
+    });
+}
+
+
+
+const heroWrapper = document.querySelector(".cards-wrapper");
+const heroCards = document.querySelectorAll(".hero-card");
+const heroPrev = document.querySelector(".slider-container .prev");
+const heroNext = document.querySelector(".slider-container .next");
+
+let heroIndex = 0;
+
+function updateHeroSlider() {
+    if (!heroCards.length || window.innerWidth <= 768) return;
+
+    const cardWidth = heroCards[0].offsetWidth + 30;
+    heroWrapper.style.transform =
+        `translateX(-${heroIndex * cardWidth}px)`;
+}
+
+if (heroNext && heroPrev) {
+    heroNext.addEventListener("click", () => {
+        if (heroIndex < heroCards.length - 1) {
+            heroIndex++;
+            updateHeroSlider();
+        }
+    });
+
+    heroPrev.addEventListener("click", () => {
+        if (heroIndex > 0) {
+            heroIndex--;
+            updateHeroSlider();
+        }
+    });
+}
+
+
+
+const battleCards = document.querySelectorAll(".battle-card");
+const battlePrev = document.getElementById("battlePrev");
+const battleNext = document.getElementById("battleNext");
+
+let battleIndex = 1;
+
+function updateBattleSlider() {
+    battleCards.forEach((card, index) => {
+        card.classList.remove("active", "side");
+
+        if (index === battleIndex) {
+            card.classList.add("active");
+        } else {
+            card.classList.add("side");
+        }
+    });
+
+    battlePrev.classList.remove("active", "disabled");
+    battleNext.classList.remove("active", "disabled");
+
+    if (battleIndex === 0) {
+        battlePrev.classList.add("disabled");
+        battleNext.classList.add("active");
+    } 
+    else if (battleIndex === battleCards.length - 1) {
+        battleNext.classList.add("disabled");
+        battlePrev.classList.add("active");
+    } 
+    else {
+        battlePrev.classList.add("active");
+        battleNext.classList.add("active");
+    }
+}
+
+if (battleNext && battlePrev) {
+    battleNext.addEventListener("click", () => {
+        if (battleIndex < battleCards.length - 1) {
+            battleIndex++;
+            updateBattleSlider();
+        }
+    });
+
+    battlePrev.addEventListener("click", () => {
+        if (battleIndex > 0) {
+            battleIndex--;
+            updateBattleSlider();
+        }
+    });
+}
+
+
+
+updateHeroSlider();
+updateBattleSlider();
+
+window.addEventListener("resize", updateHeroSlider);
+</script>
+</body>
+</html>
